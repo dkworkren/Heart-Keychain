@@ -1,5 +1,5 @@
 # Heart-Keychain
-A keychain that u can giv to someone u like or idk
+
 <img width="1600" height="1200" alt="HC SKETCH (36)" src="https://github.com/user-attachments/assets/4f315490-760a-4c9b-a500-7c579ed4e127" />
 
 Basically a keychain that you can make on your own and also to test your soldering skillsss yayayayayaya
@@ -19,9 +19,11 @@ Uuh, Prepare the stuff, solder it, program it, and ur good to gooo!!!
 *please dont bridge the wires
 
 Wiring Diagram
+
 <img width="371" height="320" alt="image" src="https://github.com/user-attachments/assets/48a76211-3245-4582-a5aa-43c8232404e7" />
 
 3D Sketches
+
 <img width="1273" height="489" alt="Heart Keychian" src="https://github.com/user-attachments/assets/c1178df0-8778-4b69-aadf-c68df16cbe28" />
 <img width="1273" height="489" alt="Heart Keychian (1)" src="https://github.com/user-attachments/assets/d9c61015-98bb-400d-9784-b56b0c7cf587" />
 <img width="1273" height="489" alt="Heart Keychian (2)" src="https://github.com/user-attachments/assets/14a9ac52-6234-4bd8-837b-8fe21d0dbbdf" />
