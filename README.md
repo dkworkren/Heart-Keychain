@@ -18,6 +18,12 @@ yea thats it ig?
 Uuh, Prepare the stuff, solder it, program it, and ur good to gooo!!!
 *please dont bridge the wires
 
+# Stuff that might be needed but is not in the BOM
+1. Glue Gun
+2. Soldering Paste + Soldering Tin
+3. Keychain rings (if you wanna make it a keychain)
+4. Electrical Tape
+
 Wiring Diagram
 
 <img width="371" height="320" alt="image" src="https://github.com/user-attachments/assets/48a76211-3245-4582-a5aa-43c8232404e7" />
